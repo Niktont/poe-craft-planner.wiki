@@ -1,4 +1,4 @@
-Plan consist of steps, steps have name, description, resources and results. Steps description can render Markdown/HTML and local images.
+Plan consist of steps, steps have name, description, resources and results. Steps description can render Markdown/HTML and local images. Description can be edited by clicking on it and pressing F2 or from context menu.
 
 Resources and results contain items of types Exchange, Trade, Custom and Step. Exchange type is for items which can be traded on currency exchange, Trade type - for other items, for Custom items you can specify cost in currency, gold and time yourself, Step items refers to previous steps of the plan. Check header tooltip for descriptions of columns. Link can be opened with CTRL+click. Items can be moved in and between resources and results by dragging.
 
