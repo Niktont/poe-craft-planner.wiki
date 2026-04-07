@@ -7,13 +7,13 @@ On the first startup you need to select leagues and app will initialize currency
 1. Dock windows which contains plans and folders for PoE 1 and PoE 2. Use context menu to add, delete or export them, double click names to change them, plans and folders can be moved by dragging.
 2. Current plan, for details see [https://github.com/Niktont/poe-craft-planner/wiki/Plan](https://github.com/Niktont/poe-craft-planner/wiki/Plan).
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/daaf37f5-08bf-4c1e-9fa6-8560bef560bc" />
+<img width="995" height="633" alt="image" src="https://github.com/user-attachments/assets/42ba1626-dbb9-478c-96e4-455c7a50aac0" />
 
 ## Menu and toolbar
 
 - Plans can be saved and imported in the File menu, you can also drop exported files in app window to import them.
-- [Searches can be added](https://github.com/Niktont/poe-craft-planner/wiki/Saving-searches) for specific game from Edit menu or by clicking on Manage Searches in the toolbar. Use [Update Costs](https://github.com/Niktont/poe-craft-planner/wiki/Price-Checking) in the toolbar or press F5 to update prices of items and steps.
-- In-app browser page can be opened from View menu, you can also hide steps descriptions and empty resources or results.
+- [Searches can be added](https://github.com/Niktont/poe-craft-planner/wiki/Saving-searches) for specific game from Edit menu or by clicking on Searches  in the toolbar. Use [Update Costs](https://github.com/Niktont/poe-craft-planner/wiki/Price-Checking) in the toolbar or press F5 to update prices of items and steps.
+- In-app browser page can be opened from View menu, you can also hide some UI elements.
 - Use [Shopping Mode](https://github.com/Niktont/poe-craft-planner/wiki/Shopping-Mode) in the toolbar to open shopping list for current plan.
-
-
+- Snapshot field  in the toolbar can be used to select [current snapshot](https://github.com/Niktont/poe-craft-planner/wiki/Snapshots).
+- Arrows (or Alt+← and Alt+→) are used for back/forward navigation in plans selection history.
