@@ -1,15 +1,32 @@
 Plan consist of steps, steps have name, description, resources and results. Steps description can render Markdown/HTML and local images. Description can be edited by clicking on it and pressing F2 or from context menu.
 
-Resources and results contain items of types Exchange, Trade, Custom and Step. Exchange type is for items which can be traded on currency exchange, Trade type - for other items, for Custom items you can specify cost in currency, gold and time yourself, Step items refers to previous steps of the plan. Check header tooltip for descriptions of columns. Link can be opened with CTRL+click. Items can be moved in and between resources and results by dragging.
+Resources and results contain items of types Exchange, Trade, Custom, Step and Plan. Exchange type is for items which can be traded on currency exchange, Trade type - for other items, for Custom items you can specify cost in currency, gold and time yourself, Step items refers to previous steps of the plan, Plan items refers to other plans. Check header tooltip for descriptions of columns.
 
-<img width="808" height="674" alt="image" src="https://github.com/user-attachments/assets/ef20bebf-544b-4ae0-847f-161327c84f20" />
+Link can be opened with Alt+Click. Items can be moved in and between resources and results by dragging. Plans and folders from dock windows can also be dropped into item tables , hold Alt while starting drag to not switch current plan.
+
+<img width="827" height="582" alt="image" src="https://github.com/user-attachments/assets/7f083993-936e-4e89-b5d1-e12e096e202f" />
 
 Steps can be duplicated or copied and pasted from the context menu. Copy will take only reference to the step, so don't delete it before pasting. Pasting step will also paste all of its dependencies (Step items in resources and results).
 
-Checkbox in the top right corner of steps used to set Final step for the plan. If you uncheck it, last step in the plan will be considered as Final. Costs of Final step will be displayed in the title of plan and in dock windows.
+Checkbox on the right of title of steps is used to set Final step for the plan. If you uncheck it, last step in the plan will be considered as Final. Costs of Final step will be displayed in the title of plan and in dock windows.
 
-Items can be added or deleted with actions in the context menu:
+Items can be managed with actions in the context menu:
 
-<img width="342" height="314" alt="image" src="https://github.com/user-attachments/assets/e3b8b01c-31e3-47d2-adda-f172bc403c19" />
+<img width="246" height="263" alt="image" src="https://github.com/user-attachments/assets/1a949ba1-9bc5-4215-8f29-6f92dcd29b12" />
+<img width="246" height="232" alt="image" src="https://github.com/user-attachments/assets/2806cc99-151c-4085-b769-8b9970e5c1ba" />
+
 
 Confirmation for deleting search can be skipped by holding SHIFT while clicking. You can set time of the item as default for specific search (Trade items) or currency (Exchange items).
+
+## Custom cost calculation
+
+You can set custom expression for calculating total cost of resources and results. In expression integers refers to items row number, following operations are supported:
+- Addition with operator "+".
+- Subtraction with operator "-".
+- Minimum with operator "|" or function min.
+- Maximum with operator  or function max.
+- Parenthesized expressions.
+
+<img width="432" height="198" alt="image" src="https://github.com/user-attachments/assets/bb3d478c-d68a-4f22-932f-82a566fe19a8" />
+
+Operators "|" and "&" have higher precedence than "+" and "-".
