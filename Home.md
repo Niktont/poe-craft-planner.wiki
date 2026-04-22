@@ -12,8 +12,8 @@ On the first startup you need to select leagues and app will initialize currency
 ## Menu and toolbar
 
 - Plans can be saved and imported in the File menu, you can also drop exported files in app window to import them.
-- [Searches can be added](https://github.com/Niktont/poe-craft-planner/wiki/Saving-searches) for specific game from Edit menu or by clicking on Searches  in the toolbar. Use [Update Costs](https://github.com/Niktont/poe-craft-planner/wiki/Price-Checking) in the toolbar or press F5 to update prices of items and steps.
-- In-app browser page can be opened from View menu, you can also hide some UI elements.
+- [Searches can be added](https://github.com/Niktont/poe-craft-planner/wiki/Saving-searches) for specific game from Edit menu or by clicking on Searches  in the toolbar. Use [Update Costs](https://github.com/Niktont/poe-craft-planner/wiki/Price-Checking) in the toolbar or press <kbd>F5</kbd> to update prices of items and steps.
+- In-app browser page can be opened from View menu, you can also hide some UI elements and choose to display parsed trade search query in the tooltip for Trade items.
 - Use [Shopping Mode](https://github.com/Niktont/poe-craft-planner/wiki/Shopping-Mode) in the toolbar to open shopping list for current plan.
 - Snapshot field  in the toolbar can be used to select [current snapshot](https://github.com/Niktont/poe-craft-planner/wiki/Snapshots).
-- Arrows (or Alt+← and Alt+→) are used for back/forward navigation in plans selection history.
+- Arrows (or <kbd>Alt</kbd>+<kbd>←</kbd> and <kbd>Alt</kbd>+<kbd>→</kbd>) are used for back/forward navigation in plans selection history.
