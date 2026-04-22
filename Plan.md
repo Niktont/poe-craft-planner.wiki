@@ -1,8 +1,8 @@
-Plan consist of steps, steps have name, description, resources and results. Steps description can render Markdown/HTML and local images. Description can be edited by clicking on it and pressing F2 or from context menu.
+Plan consist of steps, steps have name, description, resources and results. Steps description can render Markdown/HTML and local images. Description can be edited by clicking on it and pressing F2 or from context menu. Plans can be opened in a new window with middle mouse button.
 
 Resources and results contain items of types Exchange, Trade, Custom, Step and Plan. Exchange type is for items which can be traded on currency exchange, Trade type - for other items, for Custom items you can specify cost in currency, gold and time yourself, Step items refers to previous steps of the plan, Plan items refers to other plans. Check header tooltip for descriptions of columns.
 
-Link can be opened with Alt+Click. Items can be moved in and between resources and results by dragging. Plans and folders from dock windows can also be dropped into item tables , hold Alt while starting drag to not switch current plan.
+Link can be opened with Alt+Click. Items can be moved in and between resources and results by dragging. Plans and folders from dock windows can also be dropped into item tables or into description, hold Alt while starting drag to not switch current plan.
 
 <img width="827" height="582" alt="image" src="https://github.com/user-attachments/assets/7f083993-936e-4e89-b5d1-e12e096e202f" />
 
@@ -16,7 +16,7 @@ Items can be managed with actions in the context menu:
 <img width="246" height="232" alt="image" src="https://github.com/user-attachments/assets/2806cc99-151c-4085-b769-8b9970e5c1ba" />
 
 
-Confirmation for deleting search can be skipped by holding SHIFT while clicking. You can set time of the item as default for specific search (Trade items) or currency (Exchange items).
+Confirmation for search deleting can be skipped by holding SHIFT while clicking. You can set time of the item as default for specific search (Trade items) or currency (Exchange items).
 
 ## Custom cost calculation
 
@@ -27,6 +27,6 @@ You can set custom expression for calculating total cost of resources and result
 - Maximum with operator  or function max.
 - Parenthesized expressions.
 
-<img width="432" height="198" alt="image" src="https://github.com/user-attachments/assets/bb3d478c-d68a-4f22-932f-82a566fe19a8" />
+<img width="445" height="163" alt="image" src="https://github.com/user-attachments/assets/bc82df56-3359-42ef-9c0d-7ebcfdb9d577" />
 
 Operators "|" and "&" have higher precedence than "+" and "-".
